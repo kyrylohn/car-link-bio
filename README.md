@@ -1,8 +1,24 @@
 # Contact the car owner
 
+<p align="center"><img src="docs/cover.jpg" alt="QR contact card for a car owner" width="100%"></p>
+
+<p align="center">
+  <a href="https://kyrylohn.github.io/car-link-bio/"><img src="https://img.shields.io/badge/live-GitHub%20Pages-222?logo=github" alt="Live page"></a>
+  <img src="https://img.shields.io/badge/Cloudflare-Workers%20%2B%20KV-F38020?logo=cloudflare&logoColor=white" alt="Cloudflare Workers + KV">
+  <img src="https://img.shields.io/badge/Telegram-bot-26A5E4?logo=telegram&logoColor=white" alt="Telegram">
+  <img src="https://img.shields.io/badge/UI-UA%20%7C%20EN-ffd500" alt="UI: Ukrainian and English">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="License: MIT"></a>
+</p>
+
 A page for a QR sticker on the car: someone next to the car can call the owner,
 open Telegram, or send a short report (what happened, a comment, a photo and,
 optionally, their location). Live: https://kyrylohn.github.io/car-link-bio/
+
+## Screenshots
+
+| Light | Dark |
+|:---:|:---:|
+| <img src="docs/screen-light.png" alt="Light theme" width="260"> | <img src="docs/screen-dark.png" alt="Dark theme" width="260"> |
 
 ## How it works
 
