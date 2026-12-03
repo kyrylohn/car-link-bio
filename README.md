@@ -36,6 +36,13 @@ The Worker exposes:
 - `GET /status?t=ticket`: the owner's reply to a report, shown live on the page
 - `POST /tg`: Telegram webhook for the reply buttons under each report ("coming in 5 min" etc.), stored in KV
 
+## Privacy
+
+- A visit notification includes the approximate location by IP, the network and the device, taken from the request (Cloudflare metadata and the user agent).
+- No cookies and no third-party analytics. `localStorage` keeps only the chosen language, a visit counter and the ticket of a pending report.
+- Precise location is sent only if the visitor ticks "share location" and the browser grants permission.
+- Reports and photos go straight to Telegram. The Worker stores only the owner's reply in KV, for 24 hours, so the page can show it.
+
 ## Deploy the Worker
 
 ```bash
